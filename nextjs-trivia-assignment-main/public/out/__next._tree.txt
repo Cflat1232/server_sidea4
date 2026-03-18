@@ -1,0 +1,3 @@
+:HL["/_next/static/chunks/4a4f225e6e75c8af.css","style"]
+:HL["https://cdn.sanity.io/images/69gynzbl/production/d97cd42c5ada29f3bb9fa708f42b265047ce36ed-734x437.jpg","image"]
+0:{"buildId":"4IHDRTcU1xys_x1JweWyk","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
