@@ -7,7 +7,7 @@ export default async function Characters() {
     
     return (
         <>
-        <h2>Characters</h2>
+        <h2>Characters updated</h2>
         <ul>
             { data.results.map((character) => {   
                 return <li key={character.id}><Link href={"/characters/" + character.id} key={character.id}>{character.name}</Link></li>
